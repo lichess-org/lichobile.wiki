@@ -12,4 +12,6 @@ Please reports the bugs you find on [github.com/veloce/lichobile/issues](https:/
 
 If you don't have a Github account, you can also report bugs on the #lichess IRC channel, on freenode.
 
+Please detail your phone hardware and operating system in the bug report.
+
 Please do not report mobile application bugs in lichess forum.
