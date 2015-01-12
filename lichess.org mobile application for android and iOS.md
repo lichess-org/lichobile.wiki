@@ -9,3 +9,7 @@ Android 4.0+ is supported.
 ### Bugs
 
 Please reports the bugs you find on [github.com/veloce/lichobile/issues](https://github.com/veloce/lichobile/issues).
+
+If you don't have a Github account, you can also report bugs on the #lichess IRC channel, on freenode.
+
+Please do not report mobile application bugs in lichess forum.
