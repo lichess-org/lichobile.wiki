@@ -20,4 +20,8 @@ Bug reports MUST contain:
 - description of the observed behavior
 - description of the expected behavior
 
+If you have an Android device you can use [dev tools](https://developer.chrome.com/devtools/docs/remote-debugging)
+
+Sending Javascript errors with your bug report is extremely helpful.
+
 Please do not report mobile application bugs in lichess forum.
