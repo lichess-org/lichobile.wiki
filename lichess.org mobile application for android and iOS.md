@@ -1,5 +1,9 @@
 Just like lichess.org, this application will always be free for all, and will never contain advertisements.
 
+Android download page: [http://bit.ly/1DUkZqx](http://bit.ly/1DUkZqx)
+
+iOS download page [http://bit.ly/1u3aL1k](http://bit.ly/1u3aL1k)
+
 ## Early Beta
 
 Get the latest beta version on [download.lichess.org](http://download.lichess.org). Check that page for updates!
