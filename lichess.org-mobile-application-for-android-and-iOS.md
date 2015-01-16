@@ -2,8 +2,6 @@ Just like lichess.org, this application will always be free for all, and will ne
 
 ## Early Beta
 
-Get the latest beta version on [download.lichess.org](http://download.lichess.org). Check that page for updates!
-
 Android 4.1.2+ is supported.
 
 Android beta download page: [http://bit.ly/1DUkZqx](http://bit.ly/1DUkZqx)
