@@ -4,7 +4,7 @@ Just like lichess.org, this application will always be free for all, and will ne
 
 Android 4.1.2+ is supported.
 
-Android beta download page: [http://bit.ly/1DUkZqx](http://bit.ly/1DUkZqx)
+Android beta download page: [http://bit.ly/1RwrCV4](http://bit.ly/1RwrCV4)
 
 iOS beta download page [http://bit.ly/1u3aL1k](http://bit.ly/1u3aL1k)
 
