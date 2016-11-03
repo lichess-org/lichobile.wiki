@@ -32,3 +32,16 @@ server {
 }
 ```
 
+You also need to disable csrf security in lila:
+
+```
+// /home/user/lila/conf/application.conf
+
+...
+
+security {
+  csfr.enabled = false
+}
+
+...
+```
