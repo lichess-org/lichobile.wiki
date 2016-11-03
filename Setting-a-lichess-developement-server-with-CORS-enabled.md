@@ -33,6 +33,9 @@ server {
     proxy_http_version 1.1;
     proxy_pass http://127.0.0.1:9663/;
   }
+
+  ...
+
 }
 ```
 
