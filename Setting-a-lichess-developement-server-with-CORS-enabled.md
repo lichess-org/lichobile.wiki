@@ -1,3 +1,5 @@
+While developing the mobile application you find useful to host the assets in a local webserver, to enable live reloading of the code and speed up and improve the dev experience. For this to work, you need to setup a lichess server that enables cross origin requests.
+
 First step is to setup the lila dev server like described here:
 https://github.com/ornicar/lila/wiki/Lichess-Development-Onboarding
 
