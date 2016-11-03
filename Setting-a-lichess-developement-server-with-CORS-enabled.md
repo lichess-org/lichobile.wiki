@@ -1,7 +1,9 @@
 First step is to setup the lila dev server like described here:
 https://github.com/ornicar/lila/wiki/Lichess-Development-Onboarding
 
-Then you need to enable CORS. This is done in the nginx config, under the web server location config, as shown in this example:
+Then you need to enable CORS. This is done in the nginx config, under the web server location config, as shown in the following example.
+
+Note that only the host `http://localhost:8081` is authorized in this example. You can't put `'*'` because the browser would reject the request.
 
 ```
 server {
@@ -45,3 +47,5 @@ security {
 
 ...
 ```
+
+At this point you normally have a lichess server that authorizes cross origin requests for your configured host.
