@@ -1,13 +1,5 @@
 Just like lichess.org, this application will always be free for all, and will never contain advertisements.
 
-## Early Beta
-
-Android 4.1.2+ is supported.
-
-Android beta download page: [http://bit.ly/1RwrCV4](http://bit.ly/1RwrCV4)
-
-iOS beta download page [http://bit.ly/1u3aL1k](http://bit.ly/1u3aL1k)
-
 ### Bugs
 
 Please reports the bugs you find on [github.com/veloce/lichobile/issues](https://github.com/veloce/lichobile/issues).
