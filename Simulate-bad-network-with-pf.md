@@ -1,4 +1,4 @@
-First create an anchor and reload pfctl conf:
+First create an anchor and reload pf conf:
 
     (cat /etc/pf.conf && echo "dummynet-anchor \"lichess\"" && echo "anchor \"lichess\"") | sudo pfctl -f -
 
