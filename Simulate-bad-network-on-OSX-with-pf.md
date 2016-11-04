@@ -14,9 +14,9 @@ Here it simulate a very bad network, with a limited bandwidth and a packet loss 
 
 Enable/disable firewall:
 
-   sudo pfctl [-e|-d]
+    sudo pfctl [-e|-d]
 
 Reset conf:
 
-   sudo dnctl flush
-   sudo pfctl -f /etc/pf.conf 
+    sudo dnctl flush
+    sudo pfctl -f /etc/pf.conf 
