@@ -1,3 +1,5 @@
+# CORS
+
 While developing the mobile application you find useful to host the assets in a local webserver, to enable live reloading of the code and speed up and improve the dev experience. For this to work, you need to setup a lichess server with cross origin requests enabled.
 
 First step is to setup the lila dev server like described here:
@@ -54,3 +56,18 @@ security {
 ```
 
 At this point you normally have a lichess server that authorizes cross origin requests for your configured host.
+
+
+# Settings /etc/hosts on android emulator
+
+Remount device to make it writable
+
+    adb -s emulator-5554 remount
+
+Now grap host file and put it in your filesystem
+
+    adb -s emulator-5554 pull /system/etc/hosts ~
+
+Edit and add your hosts, then push it back onto the emulator
+
+    adb -s emulator-5554 push ~/hosts /system/etc/hosts
