@@ -10,6 +10,7 @@ export ANDROID_SDK=$HOME/Library/Android/sdk
 export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 ```
 
+Push a host file to emulator:
 
 ```
 $ emulator -avd <avdname> -writable-system
