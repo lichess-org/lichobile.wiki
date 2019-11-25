@@ -9,8 +9,7 @@ On OSX, you probably need to have this env vars set for this to work:
 export ANDROID_SDK=$HOME/Library/Android/sdk
 export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 ```
-
-Push a host file to emulator:
+Create a custom host file for the emulator:
 
 ```
 $ cat <local>/hosts
@@ -26,6 +25,12 @@ $ cat <local>/hosts
 
 # 10.0.2.2 is the emulator alias to the host loopback interface
 10.0.2.2 lila.localhost assets.localhost
+
+```
+
+Push the file to emulator:
+
+```
 $ emulator -avd <avdname> -writable-system
 $ adb root
 $ adb remount
