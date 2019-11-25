@@ -3,7 +3,7 @@ Use directly the guide found in lila wiki: https://github.com/ornicar/lila/wiki/
 
 # Settings /etc/hosts on android emulator
 
-You probably need to have this env vars set for this to work:
+On OSX, you probably need to have this env vars set for this to work:
 
 ```
 export ANDROID_SDK=$HOME/Library/Android/sdk
