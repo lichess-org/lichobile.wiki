@@ -1,8 +1,3 @@
-Use directly the guide found in lila wiki: https://github.com/ornicar/lila/wiki/Lichess-Development-Onboarding
-
-
-# Settings /etc/hosts on android emulator
-
 On OSX, you probably need to have this env vars set for this to work:
 
 ```
